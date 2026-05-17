@@ -1,0 +1,938 @@
+.ifp-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.ifp-hero {
+  position: relative;
+  background: linear-gradient(135deg, #1a5a1a 0%, #2d7a2d 50%, #3a9a3a 100%);
+  padding: 100px 0 120px;
+  text-align: center;
+}
+
+.ifp-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.ifp-hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.ifp-hero-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.ifp-hero-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  line-height: 0;
+}
+
+.ifp-hero-wave svg {
+  width: 100%;
+  height: 80px;
+  display: block;
+}
+
+.ifp-content-section {
+  background: #fff;
+  padding: 60px 0 80px;
+}
+
+.ifp-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.ifp-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 30px;
+  background: #f0fdf0;
+  border: 2px solid #d4e8d4;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  transition: all 0.2s ease;
+}
+
+.ifp-tab-btn:hover {
+  border-color: var(--primary-green);
+  background: #e8f5e8;
+}
+
+.ifp-tab-btn.active {
+  background: var(--primary-green);
+  border-color: var(--primary-green);
+  color: #fff;
+}
+
+.ifp-tab-icon {
+  font-size: 1.2rem;
+}
+
+.ifp-tab-label {
+  white-space: nowrap;
+}
+
+.ifp-content {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  min-height: 400px;
+}
+
+.ifp-tab-content {
+  animation: ifpFadeIn 0.3s ease;
+}
+
+@keyframes ifpFadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ifp-intro-box {
+  background: linear-gradient(135deg, #e8f5e8, #f0fdf0);
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  border-left: 4px solid var(--primary-green);
+}
+
+.ifp-intro-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--primary-green-dark);
+}
+
+.ifp-intro-text {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-dark);
+}
+
+.ifp-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.ifp-benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.ifp-benefit-icon {
+  font-size: 1.3rem;
+}
+
+.ifp-benefit-text {
+  font-size: 0.85rem;
+  color: var(--text-dark);
+}
+
+.ifp-section-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 30px 0 16px;
+  color: var(--primary-green-dark);
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e8f5e8;
+}
+
+.ifp-variety-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.ifp-variety-card {
+  background: #f9fdf9;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #d4e8d4;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ifp-variety-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.ifp-variety-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.ifp-variety-icon {
+  font-size: 1.6rem;
+}
+
+.ifp-variety-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.ifp-variety-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.ifp-spec {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.ifp-spec-full {
+  grid-column: 1 / -1;
+}
+
+.ifp-spec-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--text-light);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.ifp-spec-value {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.ifp-variety-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ifp-variety-features li {
+  font-size: 0.85rem;
+  padding: 5px 0;
+  padding-left: 18px;
+  position: relative;
+  color: var(--text-dark);
+}
+
+.ifp-variety-features li::before {
+  content: '•';
+  position: absolute;
+  left: 4px;
+  color: var(--primary-green);
+  font-weight: bold;
+}
+
+.ifp-comparison-table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 30px;
+}
+
+.ifp-comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.ifp-comparison-table th {
+  background: var(--primary-green);
+  color: #fff;
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ifp-comparison-table td {
+  padding: 10px 16px;
+  font-size: 0.85rem;
+  border-bottom: 1px solid #e8f5e8;
+}
+
+.ifp-comparison-table tr:nth-child(even) {
+  background: #f9fdf9;
+}
+
+.ifp-comparison-table tr:hover {
+  background: #e8f5e8;
+}
+
+.ifp-profitability-box {
+  margin-bottom: 30px;
+}
+
+.ifp-profit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.ifp-profit-card {
+  background: #f9fdf9;
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+  border: 1px solid #d4e8d4;
+}
+
+.ifp-profit-icon {
+  font-size: 1.8rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.ifp-profit-for {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  margin-bottom: 6px;
+}
+
+.ifp-profit-pick {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--primary-green-dark);
+}
+
+.ifp-market-demand {
+  margin-bottom: 30px;
+}
+
+.ifp-demand-factors {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.ifp-demand-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f9fdf9;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.ifp-demand-check {
+  color: var(--primary-green);
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.ifp-medicinal-mushrooms {
+  margin-bottom: 20px;
+}
+
+.ifp-medicinal-intro {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+.ifp-med-mush-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ifp-med-mush-card {
+  background: #f9fdf9;
+  border-radius: 10px;
+  padding: 16px;
+  border: 1px solid #d4e8d4;
+}
+
+.ifp-med-mush-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--primary-green-dark);
+}
+
+.ifp-med-mush-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ifp-med-mush-card ul li {
+  font-size: 0.85rem;
+  padding: 4px 0;
+  padding-left: 16px;
+  position: relative;
+}
+
+.ifp-med-mush-card ul li::before {
+  content: '💊';
+  position: absolute;
+  left: 0;
+  font-size: 0.7rem;
+}
+
+.ifp-med-mush-note {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  font-style: italic;
+  text-align: center;
+}
+
+.ifp-basics-grid {
+  margin-bottom: 30px;
+}
+
+.ifp-basics-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.ifp-basic-card {
+  background: #f9fdf9;
+  border-radius: 8px;
+  padding: 14px;
+  border-left: 3px solid var(--primary-green);
+}
+
+.ifp-basic-label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-light);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.ifp-basic-value {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.ifp-ooty-section,
+.ifp-soil-climate-section,
+.ifp-propagation-section,
+.ifp-planting-section,
+.ifp-irrigation-section,
+.ifp-manure-section,
+.ifp-foliar-section,
+.ifp-weed-section,
+.ifp-protection-section,
+.ifp-harvest-section,
+.ifp-processing-section,
+.ifp-oil-section {
+  margin-bottom: 30px;
+}
+
+.ifp-ooty-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.ifp-ooty-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: #f9fdf9;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.ifp-feature-check {
+  color: var(--primary-green);
+  font-weight: bold;
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.ifp-soil-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.ifp-soil-card {
+  background: #f9fdf9;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #d4e8d4;
+}
+
+.ifp-soil-label {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--text-light);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.ifp-soil-value {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.ifp-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ifp-step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #f9fdf9;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.ifp-step-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: var(--primary-green);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.ifp-manure-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.ifp-manure-card {
+  background: #f9fdf9;
+  border-radius: 8px;
+  padding: 14px;
+  border-left: 3px solid var(--primary-green);
+}
+
+.ifp-manure-label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-light);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.ifp-manure-value {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.ifp-yield-section {
+  margin-bottom: 30px;
+}
+
+.ifp-yield-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.ifp-yield-card {
+  background: linear-gradient(135deg, #e8f5e8, #f0fdf0);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #d4e8d4;
+}
+
+.ifp-yield-product {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary-green-dark);
+  margin-bottom: 8px;
+}
+
+.ifp-yield-value {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.ifp-economics-section {
+  margin-bottom: 30px;
+}
+
+.ifp-eco-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.ifp-eco-card {
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+.ifp-eco-cost {
+  background: #fff3e0;
+  border: 2px solid #ffb74d;
+}
+
+.ifp-eco-income {
+  background: #e8f5e9;
+  border: 2px solid #66bb6a;
+}
+
+.ifp-eco-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.ifp-eco-cost .ifp-eco-label {
+  color: #e65100;
+}
+
+.ifp-eco-income .ifp-eco-label {
+  color: #2e7d32;
+}
+
+.ifp-eco-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.ifp-eco-cost .ifp-eco-value {
+  color: #e65100;
+}
+
+.ifp-eco-income .ifp-eco-value {
+  color: #2e7d32;
+}
+
+.ifp-medicinal-benefits-section {
+  margin-bottom: 20px;
+}
+
+.ifp-med-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.ifp-med-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #f9fdf9;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #d4e8d4;
+}
+
+.ifp-med-benefit-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: var(--primary-green);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.ifp-plant-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ifp-plant-card {
+  border: 2px solid #d4e8d4;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.ifp-plant-card:hover {
+  border-color: var(--primary-green);
+}
+
+.ifp-plant-card.expanded {
+  border-color: var(--primary-green);
+  box-shadow: 0 4px 16px rgba(34, 139, 34, 0.1);
+}
+
+.ifp-plant-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  cursor: pointer;
+  background: #f9fdf9;
+  transition: background 0.2s;
+  user-select: none;
+}
+
+.ifp-plant-header:hover {
+  background: #e8f5e8;
+}
+
+.ifp-plant-icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.ifp-plant-title-group {
+  flex: 1;
+}
+
+.ifp-plant-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin: 0 0 2px;
+}
+
+.ifp-plant-preview {
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.ifp-plant-arrow {
+  font-size: 0.7rem;
+  color: var(--primary-green);
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.ifp-plant-arrow.open {
+  transform: rotate(180deg);
+}
+
+.ifp-plant-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+  background: #fff;
+}
+
+.ifp-plant-body.open {
+  max-height: 10000px;
+  padding: 20px;
+  border-top: 1px solid #e8f5e8;
+}
+
+.ifp-plant-content-inner {
+  animation: ifpFadeIn 0.3s ease;
+}
+
+.ifp-sub-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 24px 0 12px;
+  color: var(--primary-green-dark);
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e8f5e8;
+}
+
+.ifp-sub-title:first-child {
+  margin-top: 0;
+}
+
+.ifp-medicinal-section,
+.ifp-global-section,
+.ifp-variety-section,
+.ifp-intercrop-section,
+.ifp-curing-section,
+.ifp-seed-section,
+.ifp-market-section {
+  margin-bottom: 24px;
+}
+
+.ifp-eco-profit {
+  background: #e3f2fd;
+  border: 2px solid #42a5f5;
+}
+
+.ifp-eco-profit .ifp-eco-label {
+  color: #1565c0;
+}
+
+.ifp-eco-profit .ifp-eco-value {
+  color: #1565c0;
+}
+
+
+@media (max-width: 1024px) {
+  .ifp-hero-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .ifp-hero-title {
+    font-size: 2rem;
+  }
+  .ifp-hero-subtitle {
+    font-size: 1rem;
+  }
+  .ifp-benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ifp-variety-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ifp-med-mush-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ifp-demand-factors {
+    grid-template-columns: 1fr;
+  }
+  .ifp-ooty-features-grid {
+    grid-template-columns: 1fr;
+  }
+  .ifp-yield-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .ifp-hero {
+    padding: 80px 0 100px;
+  }
+  .ifp-hero-title {
+    font-size: 1.8rem;
+  }
+  .ifp-hero-subtitle {
+    font-size: 0.95rem;
+    padding: 0 16px;
+  }
+  .ifp-content-section {
+    padding: 40px 0 60px;
+  }
+  .ifp-tabs {
+    gap: 8px;
+  }
+  .ifp-tab-btn {
+    padding: 10px 16px;
+    font-size: 0.85rem;
+  }
+  .ifp-content {
+    padding: 20px 16px;
+  }
+  .ifp-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  .ifp-variety-grid {
+    grid-template-columns: 1fr;
+  }
+  .ifp-profit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ifp-med-mush-grid {
+    grid-template-columns: 1fr;
+  }
+  .ifp-eco-cards {
+    grid-template-columns: 1fr;
+  }
+  .ifp-yield-cards {
+    grid-template-columns: 1fr;
+  }
+  .ifp-med-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  .ifp-soil-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ifp-manure-grid {
+    grid-template-columns: 1fr;
+  }
+  .ifp-basics-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .ifp-hero {
+    padding: 60px 0 80px;
+  }
+  .ifp-hero-title {
+    font-size: 1.5rem;
+  }
+  .ifp-hero-subtitle {
+    font-size: 0.9rem;
+  }
+  .ifp-profit-grid {
+    grid-template-columns: 1fr;
+  }
+  .ifp-soil-cards {
+    grid-template-columns: 1fr;
+  }
+  .ifp-tab-btn {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+  .ifp-tab-icon {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,283 @@
+.fertilizer-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  padding-top: 100px;
+}
+
+.fertilizer-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.fertilizer-header h2 {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.fertilizer-header p {
+  color: #7f8c8d;
+  font-size: 16px;
+}
+
+.fertilizer-form {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-section {
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-size: 18px;
+  color: #27ae60;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.form-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.form-grid.two-col {
+  grid-template-columns: 1fr 1fr;
+}
+
+.form-grid.three-col {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #2c3e50;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-select {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.form-select:focus {
+  outline: none;
+  border-color: #27ae60;
+}
+
+.input-with-unit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input-with-unit input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.input-with-unit input:focus {
+  outline: none;
+  border-color: #27ae60;
+}
+
+.input-with-unit input.error {
+  border-color: #e74c3c;
+}
+
+.input-with-unit .unit {
+  font-size: 13px;
+  color: #7f8c8d;
+  min-width: 45px;
+}
+
+.error-text {
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.btn-reset,
+.btn-submit {
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-reset {
+  background: #ecf0f1;
+  border: none;
+  color: #2c3e50;
+}
+
+.btn-reset:hover {
+  background: #bdc3c7;
+}
+
+.btn-submit {
+  background: #27ae60;
+  border: none;
+  color: #fff;
+}
+
+.btn-submit:hover {
+  background: #219a52;
+}
+
+.btn-submit:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #fff;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.fertilizer-result {
+  margin-top: 30px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fertilizer-result h3 {
+  font-size: 22px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.fertilizer-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+  color: #fff;
+}
+
+.fertilizer-icon {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.fertilizer-info h4 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.fertilizer-desc {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.fertilizer-usage,
+.fertilizer-confidence {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.npk-analysis {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.npk-analysis h4 {
+  font-size: 16px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.npk-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.npk-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.npk-label {
+  font-size: 14px;
+  color: #7f8c8d;
+}
+
+.npk-status {
+  padding: 6px 16px;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .form-grid.two-col,
+  .form-grid.three-col {
+    grid-template-columns: 1fr;
+  }
+  
+  .fertilizer-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .npk-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}

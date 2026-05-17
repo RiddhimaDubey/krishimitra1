@@ -1,0 +1,11 @@
+.roi-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--light-bg);
+}
+
+.roi-main {
+  flex: 1;
+  padding: 100px 20px 60px;
+}
